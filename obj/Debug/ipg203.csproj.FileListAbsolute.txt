@@ -1,0 +1,7 @@
+D:\_C#_\ipg203\ipg203\bin\Debug\ipg203.exe.config
+D:\_C#_\ipg203\ipg203\bin\Debug\ipg203.exe
+D:\_C#_\ipg203\ipg203\bin\Debug\ipg203.pdb
+D:\_C#_\ipg203\ipg203\obj\Debug\ipg203.csproj.AssemblyReference.cache
+D:\_C#_\ipg203\ipg203\obj\Debug\ipg203.csproj.CoreCompileInputs.cache
+D:\_C#_\ipg203\ipg203\obj\Debug\ipg203.exe
+D:\_C#_\ipg203\ipg203\obj\Debug\ipg203.pdb
